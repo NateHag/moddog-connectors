@@ -1,7 +1,7 @@
 {
   "name": "moddog",
   "version": "1.0.0",
-  "description": "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity.",
+  "description": "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity. Currently for ModDog Beta access customers only.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "moddog": {

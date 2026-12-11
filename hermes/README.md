@@ -1,5 +1,7 @@
 # ModDog Connector for Hermes Agent
 
+> **Beta Access Only:** ModDog is currently in beta. This connector is only for ModDog Beta access customers with an API key.
+
 Connect **Hermes Agent** to ModDog's hosted read-only MCP server (`https://app.moddogbot.com/mcp`) and install the `moddog` skill for daily moderation digests, health briefs, rules audits, and community recaps.
 
 Once configured and restarted, Hermes automatically discovers all granted tools under the `mcp_moddog_*` prefix.

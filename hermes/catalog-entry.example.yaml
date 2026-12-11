@@ -3,7 +3,7 @@
 # Replace `repo` and `sha` with the public repo URL and exact 40-char commit SHA.
 
 name: moddog
-description: "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity."
+description: "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity. Currently for ModDog Beta access customers only."
 repo: https://github.com/NateHag/moddog-connectors
 subdir: hermes
 sha: "0000000000000000000000000000000000000000"
