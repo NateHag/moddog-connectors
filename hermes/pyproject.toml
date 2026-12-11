@@ -1,0 +1,12 @@
+[project]
+name = "moddog-hermes-connector"
+version = "1.0.0"
+description = "Official ModDog read-only MCP connector and skill bundle for Hermes Agent."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://moddogbot.com"
+Documentation = "https://moddogbot.com/api-mcp.html"
+Privacy = "https://moddogbot.com/privacy.html"

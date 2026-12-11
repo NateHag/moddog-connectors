@@ -1,0 +1,12 @@
+{
+  "name": "moddog",
+  "displayName": "ModDog",
+  "version": "1.0.0",
+  "description": "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity.",
+  "homepage": "https://moddogbot.com/api-mcp.html",
+  "suggestedPrompts": [
+    "Give me a quick health brief for my Discord server using ModDog",
+    "Summarize pending moderation flags and recent audit log patterns",
+    "Review our server rules, channel exemptions, and bot security audit"
+  ]
+}

@@ -1,0 +1,34 @@
+# Template for opening a catalog PR against NousResearch/hermes-agent
+# Place at: plugin-catalog/moddog.yaml
+# Replace `repo` and `sha` with the public repo URL and exact 40-char commit SHA.
+
+name: moddog
+description: "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity."
+repo: https://github.com/NateHag/moddog-connectors
+subdir: hermes
+sha: "0000000000000000000000000000000000000000"
+tier: community
+category: tools
+maintainer: NateHag
+capabilities:
+  tools:
+    - moddog_get_server_info
+    - moddog_list_flags
+    - moddog_list_audit_log
+    - moddog_get_enforcement_status
+    - moddog_list_member_strikes
+    - moddog_list_rules
+    - moddog_get_server_status
+    - moddog_get_moderation_stats
+    - moddog_get_community_analytics
+    - moddog_list_campaigns
+    - moddog_list_recommendations
+    - moddog_list_events
+    - moddog_list_polls
+    - moddog_list_contests
+    - moddog_list_giveaways
+    - moddog_list_faq
+    - moddog_get_bot_audit
+  env:
+    - MODDOG_API_KEY
+    - MODDOG_BASE_URL

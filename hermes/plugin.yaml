@@ -1,0 +1,42 @@
+name: moddog
+version: "1.0.0"
+description: "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity."
+author: "ModDog"
+license: "MIT"
+homepage: "https://moddogbot.com/api-mcp.html"
+tags:
+  - moddog
+  - discord
+  - moderation
+  - analytics
+requires_env:
+  - MODDOG_API_KEY
+optional_env:
+  - MODDOG_BASE_URL
+config_schema:
+  base_url:
+    type: string
+    default: "https://app.moddogbot.com"
+    description: "ModDog API base URL (override for DEV or self-hosted instances)."
+  timeout:
+    type: integer
+    default: 30
+    description: "HTTP request timeout in seconds."
+provides_tools:
+  - moddog_get_server_info
+  - moddog_list_flags
+  - moddog_list_audit_log
+  - moddog_get_enforcement_status
+  - moddog_list_member_strikes
+  - moddog_list_rules
+  - moddog_get_server_status
+  - moddog_get_moderation_stats
+  - moddog_get_community_analytics
+  - moddog_list_campaigns
+  - moddog_list_recommendations
+  - moddog_list_events
+  - moddog_list_polls
+  - moddog_list_contests
+  - moddog_list_giveaways
+  - moddog_list_faq
+  - moddog_get_bot_audit

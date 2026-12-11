@@ -1,0 +1,7 @@
+mcp_servers:
+  moddog:
+    url: "https://app.moddogbot.com/mcp"
+    headers:
+      Authorization: "Bearer ${MODDOG_API_KEY}"
+    timeout: 60
+    connect_timeout: 30

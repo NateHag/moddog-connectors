@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "moddog": {
+      "url": "https://app.moddogbot.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MODDOG_API_KEY}"
+      }
+    }
+  }
+}

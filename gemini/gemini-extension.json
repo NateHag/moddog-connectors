@@ -1,0 +1,14 @@
+{
+  "name": "moddog",
+  "version": "1.0.0",
+  "description": "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "moddog": {
+      "httpUrl": "https://app.moddogbot.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MODDOG_API_KEY}"
+      }
+    }
+  }
+}
